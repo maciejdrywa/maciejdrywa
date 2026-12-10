@@ -71,6 +71,7 @@ public class SoftwareEngineer
 ### Hackathons
 
 - [Neuro Hackathon 2025](https://github.com/maciejdrywa/Neuro-Hackathon-2025) - A Python project for real-time EEG acquisition, signal processing and focus estimation.
+- [Best Coding Marathon 2026](https://github.com/KN-Parametr/BestHackathon2026) - A Python project for real-time emergency vehicle detection with YOLO models and Intel DL Streamer.
 
 ### Currently Working On
 
